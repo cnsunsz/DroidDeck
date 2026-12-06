@@ -36,6 +36,8 @@ __pycache__/
 app/src/main/assets/directaudio/
 app/src/main/assets/hybris/
 /tools/vr/out/
+app/src/main/assets/linuxfs/usr/local/lib/droiddeck-rockstar/
+app/src/main/assets/linuxfs/usr/local/lib/droiddeck-epic/
 
 # DroidDeck 中文版: fetched at build time by tools/zh/fetch_bundled.py, never committed.
 app/src/main/assets/bundled/
